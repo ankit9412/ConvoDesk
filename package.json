@@ -1,4 +1,12 @@
 {
+  "name": "convodesk-ai-crm",
+  "version": "2.0.0",
+  "description": "AI-Powered Multi-WhatsApp CRM with OpenRouter, RAG, Voice Transcription, Lead Scoring, Follow-ups, and Google Sheets Sync",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
   "dependencies": {
     "@whiskeysockets/baileys": "^7.0.0-rc.9",
     "axios": "^1.16.0",
